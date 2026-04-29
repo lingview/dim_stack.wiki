@@ -1,19 +1,3 @@
-# 次元栈 · Dim Stack
-
-> 基于 Spring Boot + React 的现代化个人博客系统
-
-![](https://img.shields.io/badge/Spring_Boot-4.0.6-green.svg)
-
-![](https://img.shields.io/badge/React-19.1.1-%2361DAFB.svg)
-
-![](https://img.shields.io/badge/Node.js-22.16.0-43853D.svg)
-
-![](https://img.shields.io/badge/Database-MySQL-4479A1.svg)
-
-![](https://img.shields.io/badge/Database-Redis-DC382D.svg)
-
----
-
 ## Linux部署
 
 > 环境要求（给出版本为可用版本，其他版本请自行测试）
